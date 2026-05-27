@@ -1,4 +1,4 @@
-image: macos-monterey
+image: macos-somona
 
 build_script:
   - bash: |
